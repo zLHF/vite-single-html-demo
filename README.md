@@ -1,5 +1,7 @@
 # vite-single-html-demo
 
+English | [中文](README_CN.md)
+
 A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that converts any single-entry Vite frontend project (React, Vue, Svelte, etc.) into one self-contained HTML file for offline demo, file:// distribution, and zero-dependency sharing.
 
 ## What It Does
