@@ -19,7 +19,7 @@ Copy the skill to your local skills directory:
 
 ```bash
 mkdir -p ~/.claude/skills/vite-single-html-demo
-curl -o ~/.claude/skills/vite-single-html-demo/SKILL.md https://raw.githubusercontent.com/USER/vite-single-html-demo/main/SKILL.md
+curl -o ~/.claude/skills/vite-single-html-demo/SKILL.md https://raw.githubusercontent.com/zLHF/vite-single-html-demo/main/SKILL.md
 ```
 
 Then invoke it in any Claude Code session:
